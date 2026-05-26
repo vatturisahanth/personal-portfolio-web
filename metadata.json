@@ -1,0 +1,6 @@
+{
+  "name": "Vatturi Sahanth Portfolio",
+  "description": "Interactive personal portfolio website for Vatturi Sahanth, an Artificial Intelligence student and developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
